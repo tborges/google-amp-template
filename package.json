@@ -1,13 +1,16 @@
 {
   "name": "google-amp-template",
-  "version": "0.1.8",
+  "version": "0.2.0",
   "description": "Google AMP Template Adds a valid Google AMP template to your project.",
   "main": "index.js",
   "bin": {
     "google-amp-template": "./index.js"
   },
   "scripts": {
-    "google-amp-template": "node ./index.js"
+    "google-amp-template": "node ./index.js",
+    "test": "node test/cli.test.js",
+    "validate": "npx --yes amphtml-validator@1.0.38 index.html amp/index.html",
+    "prepublishOnly": "npm test && npm run validate"
   },
   "repository": {
     "type": "git",
@@ -26,5 +29,8 @@
     "responsive"
   ],
   "author": "Troy Borges",
-  "license": "ISC"
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.3.0"
+  }
 }

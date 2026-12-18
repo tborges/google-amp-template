@@ -77,13 +77,7 @@ npm run google-amp-template # Generates the AMP folder
 </p>
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/TBorges" target="_blank">
-    <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" width="200" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://patreon.com/GoogleAMPTemplate" target="_blank">
+  <a href="https://www.patreon.com/cw/TroyBorges" target="_blank">
     <img src="https://img.shields.io/badge/Patreon-Support%20me-ff424d?logo=patreon&logoColor=white" alt="Patreon" width="200" height="90"  />
   </a>
 </p>

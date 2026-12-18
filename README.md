@@ -78,6 +78,6 @@ npm run google-amp-template # Generates the AMP folder
 
 <p align="center">
   <a href="https://www.patreon.com/cw/TroyBorges" target="_blank">
-    <img src="https://img.shields.io/badge/Patreon-Support%20me-ff424d?logo=patreon&logoColor=white" alt="Patreon" width="200" height="90"  />
+    <img src="https://img.shields.io/badge/Patreon-Support%20me-ff424d?logo=patreon&logoColor=white" alt="Patreon" width="300" height="90"  />
   </a>
 </p>

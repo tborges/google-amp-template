@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="24" viewBox="0 0 98 24" role="img" aria-label="npm latest">
+  <title>npm latest</title>
+  <rect width="98" height="24" fill="#303846"/>
+  <rect x="44" width="54" height="24" fill="#b42323"/>
+  <g fill="white" font-family="Verdana, sans-serif" font-size="12" text-anchor="middle">
+    <text x="22" y="16">npm</text>
+    <text x="71" y="16">latest</text>
+  </g>
+</svg>

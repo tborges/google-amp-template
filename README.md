@@ -2,11 +2,11 @@
   <h1>Google AMP Template</h1>
 
 <p align="center">
-  <a href="https://npmjs.org/package/google-amp-template">
-    <img src="https://img.shields.io/npm/v/google-amp-template.svg?style=flat-square" alt="npm version" />
+  <a href="https://www.npmjs.com/package/google-amp-template">
+    <img src="https://raw.githubusercontent.com/tborges/google-amp-template/master/badges/version.svg" alt="Latest version on npm" />
   </a>
   <a href="https://www.npmjs.com/package/google-amp-template">
-    <img src="https://img.shields.io/npm/dt/google-amp-template.svg?style=flat-square" alt="Total npm downloads" />
+    <img src="https://raw.githubusercontent.com/tborges/google-amp-template/master/badges/downloads.svg" alt="View npm downloads" />
   </a>
 </p>
 
@@ -18,7 +18,7 @@
 
 AMP is an open-source framework for building fast web pages. [Learn more about AMP](https://amp.dev/).
 
-## Template Features (Beta Mary) <a href="https://npmjs.org/package/google-amp-template"><img src="https://img.shields.io/npm/v/google-amp-template.svg?style=flat-square" alt="npm version" /></a>
+## Template Features (Beta Mary)
 
 - In-page navigation
 - Vimeo video
@@ -75,13 +75,13 @@ From the template repository, run `npm test` to check the packaged CLI in a temp
 ## Support the Project
 <p align="center">
   <a href="https://github.com/tborges/google-amp-template/pulls">
-    <img src="https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=popout-square" alt="Pull requests welcome" width="200" />
+    <img src="https://raw.githubusercontent.com/tborges/google-amp-template/master/badges/prs.svg" alt="Pull requests welcome" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.patreon.com/cw/TroyBorges" target="_blank">
-    <img src="https://img.shields.io/badge/Patreon-Support%20me-ff424d?logo=patreon&logoColor=white" alt="Patreon" width="350" height="90"  />
+    <img src="https://raw.githubusercontent.com/tborges/google-amp-template/master/badges/patreon.svg" alt="Support me on Patreon" />
   </a>
 </p>
 

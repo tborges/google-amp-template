@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="24" viewBox="0 0 154 24" role="img" aria-label="Patreon Support me">
+  <title>Patreon Support me</title>
+  <rect width="154" height="24" fill="#303846"/>
+  <rect x="62" width="92" height="24" fill="#bc382d"/>
+  <g fill="white" font-family="Verdana, sans-serif" font-size="12" text-anchor="middle">
+    <text x="31" y="16">Patreon</text>
+    <text x="108" y="16">Support me</text>
+  </g>
+</svg>

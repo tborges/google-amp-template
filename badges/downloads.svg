@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="24" viewBox="0 0 126 24" role="img" aria-label="npm downloads">
+  <title>npm downloads</title>
+  <rect width="126" height="24" fill="#303846"/>
+  <rect x="44" width="82" height="24" fill="#116aa3"/>
+  <g fill="white" font-family="Verdana, sans-serif" font-size="12" text-anchor="middle">
+    <text x="22" y="16">npm</text>
+    <text x="85" y="16">downloads</text>
+  </g>
+</svg>
